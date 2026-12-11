@@ -1,7 +1,7 @@
 const juiceBTN = document.getElementById("juiceSWITCH")
 const normalBTN = document.getElementById("normalSWITCH")
 const crunchBTN = document.getElementById("crunchSWITCH")
-let currentStyleSheet = document.getElementByClass("NORMAL")
+let currentStyleSheet = document.getElementById("NORMAL")
 
 juiceBTN.addEventListener("click", () => {
     let currentStyle = "css/juicy.css"

@@ -1,3 +1,12 @@
+main {
+    color: #142d6d;
+    background-color: #030021;
+}
+
+p {
+    color: #389dab;
+}
+
 button {
     background-color: aqua;
     color: black;
