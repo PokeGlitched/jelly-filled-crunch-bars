@@ -11,3 +11,11 @@ button {
     background-color: aqua;
     color: black;
 }
+
+.jellySide {
+    display: none;
+}
+
+.crunchySide {
+    display: flexs;
+}
