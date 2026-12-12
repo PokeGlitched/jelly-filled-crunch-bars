@@ -39,3 +39,7 @@ button {
 .crunchySide {
     display: flex;
 }
+
+.normalSide {
+    display: none;
+}

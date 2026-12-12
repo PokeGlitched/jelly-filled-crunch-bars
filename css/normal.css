@@ -22,9 +22,13 @@ p {
 }
 
 .jellySide {
-    display: flex;
+    display: none;
 }
 
 .crunchySide {
     display: none;
+}
+
+.normalSide {
+    display: flex;
 }
