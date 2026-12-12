@@ -1,10 +1,18 @@
 @font-face {
     font-family: DynaPuff;
-    src: url(../fonts/DynaPuff);
+    src: url(../fonts/DynaPuff/DynaPuff-VariableFont_wdth,wght.ttf);
+    font-weight: 400;
 }
+
+@font-face {
+    font-family: Yusei_Magic;
+    src: url(../fonts/Yusei_Magic/YuseiMagic-Regular.ttf);
+}
+
 
 :root {
   --DynaPuff: 'DynaPuff', sans-serif;
+  --Yusei: 'Yusei_Magic', sans-serif;
 }
 
 main {
@@ -18,6 +26,7 @@ h1 {
 
 p {
     color: #763510;
+    font-family: var(--Yusei)
 }
 
 button {

@@ -1,9 +1,28 @@
-button {
+:root {
+  --Trebuchet: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  --CourierNew: 'Courier New', Courier, monospace;
+}
+
+main {
+    background-color: #ffe4ca;
+    color: #ff5353;
+}
+
+h1 {
+    font-family: var(--CourierNew);
+}
+
+p {
+    color: #763510;
+    font-family: var(--Trebuchet)
+}
+
+.button {
     background-color: antiquewhite;
 }
 
 .jellySide {
-    display: none;
+    display: flex;
 }
 
 .crunchySide {
