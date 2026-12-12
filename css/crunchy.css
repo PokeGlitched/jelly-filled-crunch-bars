@@ -1,3 +1,12 @@
+@font-face {
+    font-family: Cousine;
+    src: url(../fonts/Cousine);
+}
+
+:root {
+  --Cousine: 'Cousine', sans-serif;
+}
+
 main {
     color: #142d6d;
     background-color: #030021;
@@ -5,6 +14,7 @@ main {
 
 p {
     color: #389dab;
+    font-family: var(--Cousine);
 }
 
 button {
@@ -17,5 +27,5 @@ button {
 }
 
 .crunchySide {
-    display: flexs;
+    display: flex;
 }

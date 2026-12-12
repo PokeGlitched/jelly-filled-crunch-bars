@@ -1,3 +1,11 @@
 button {
     background-color: antiquewhite;
 }
+
+.jellySide {
+    display: none;
+}
+
+.crunchySide {
+    display: none;
+}

@@ -1,6 +1,19 @@
+@font-face {
+    font-family: DynaPuff;
+    src: url(../fonts/DynaPuff);
+}
+
+:root {
+  --DynaPuff: 'DynaPuff', sans-serif;
+}
+
 main {
     background-color: #ffe4ca;
     color: #ff5353;
+}
+
+h1 {
+    font-family: var(--DynaPuff);
 }
 
 p {
@@ -10,6 +23,7 @@ p {
 button {
     background-color: orange;
     color: black
+
 }
 
 .jellySide {
