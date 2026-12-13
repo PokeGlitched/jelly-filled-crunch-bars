@@ -6,6 +6,12 @@ class jelly {
         this.sugar = sugar
         this.juiceIndex = juiceIndex
     }
+    imageCheck() {
+        if (this.image === null) {
+            this.image === "imgs/placeholder.png"
+    }
+    }
+    
 }
 
 jellyFlavors = [
