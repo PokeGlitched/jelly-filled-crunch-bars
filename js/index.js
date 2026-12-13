@@ -408,7 +408,7 @@ function addBar() {
                     jellyOptions.appendChild(currentOption)
                 }
                 newCell.appendChild(jellyOptions)
-            } else if (j === 1) {
+            } else if (i === 1) {
                 let crunchOptions = document.createElement("select")
                 for (let j = 0; j < jellyFlavors.length; j++) {
                     let currentCrunch = crunchFlavors[j].crunch
@@ -417,12 +417,12 @@ function addBar() {
                     crunchOptions.appendChild(currentOption)
                 }
                 newCell.appendChild(jellyOptions)
-            } else if (j === 2) {
+            } else if (i === 2) {
                 let input = document.createElement("input")
                 input.max = 24
                 input.min = 0
                 input.placeholder = "#?"
-            } else if (j === 3) {
+            } else if (i === 3) {
                 let delBTN = document.createElement("button")
                 delBTN.addEventListener("click", () => {
                     newRow.remove()
