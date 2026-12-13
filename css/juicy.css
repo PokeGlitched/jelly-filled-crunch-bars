@@ -94,3 +94,7 @@ table {
 #nextJuice:hover {
     transform: scale(1.1)
 }
+
+.chosen {
+    filter: brightness(79%);
+}

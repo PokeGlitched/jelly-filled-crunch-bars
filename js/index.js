@@ -134,7 +134,16 @@ function loadQuiz() {
 
         answerButton.addEventListener("click", ()=> {
             selectedFlavor = answer.flavor
+            answerButton.classList.add("chosen")
         })
     }
 
 }
+
+quizNext.addEventListener("click", () => {
+    if (!selectedFlavor) return
+
+    flavorScores.selectedFlavor += 1
+
+    selectedFlavor = null
+})
