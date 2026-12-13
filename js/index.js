@@ -436,3 +436,7 @@ function addBar() {
 }
 
 addBar()
+
+const addRow = document.getElementById("addRow")
+
+addRow.addEventListener("click", addBar)
