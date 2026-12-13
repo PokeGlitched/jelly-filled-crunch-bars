@@ -113,7 +113,7 @@ let flavorScores = {
     Apple: 0
 }
 
-const quizQuestion = document.getElementById("quizQuestions")
+const quizQuestion = document.getElementById("quizQuestion")
 const quizAnswers = document.getElementById("quizAnswers")
 const quizNext = document.getElementById("quizNext")
 const quizResults = document.getElementById("quizResults")
@@ -134,7 +134,6 @@ function loadQuiz() {
 
         answerButton.addEventListener("click", ()=> {
             selectedFlavor = answer.flavor
-            flavorScores[selectedFlavor] += 1
         })
     }
 
