@@ -106,11 +106,11 @@ const allQuizQuestions = [
 let currentQuizQuestion = 0
 let selectedFlavor = null
 let flavorScores = {
-    Strawberry: 0,
-    Grape: 0,
-    Coffee: 0,
-    Caramel: 0,
-    Apple: 0
+    "Strawberry": 0,
+    "Grape": 0,
+    "Coffee": 0,
+    "Caramel": 0,
+    "Apple": 0
 }
 
 const quizQuestion = document.getElementById("quizQuestion")
@@ -134,16 +134,23 @@ function loadQuiz() {
 
         answerButton.addEventListener("click", ()=> {
             selectedFlavor = answer.flavor
+            quizAnswers.querySelectorAll("button").forEach(button => {
+                button.classList.remove("chosen")
+            })
             answerButton.classList.add("chosen")
         })
     }
 
 }
 
+loadQuiz()
+
 quizNext.addEventListener("click", () => {
     if (!selectedFlavor) return
 
-    flavorScores.selectedFlavor += 1
+    flavorScores[`${selectedFlavor}`] += 1
 
     selectedFlavor = null
+
+    loadQuiz()
 })
