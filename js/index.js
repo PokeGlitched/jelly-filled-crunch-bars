@@ -51,7 +51,7 @@ const currentJuiceImage = document.getElementById("imageJuice")
 let currentJuiceIndex = 0
 let currentJelly = jellyFlavors[currentJuiceIndex]
 
-const cuurentJuiceFlavorNF = document.getElementById("currentJuiceTable")
+const currentJuiceFlavorNF = document.getElementById("currentJuiceTable")
 const currentJuiceCalories = document.getElementById("currentJuiceCalories")
 const currentJuiceSugar = document.getElementById("currentJuiceSugar")
 const currentJuiceIndexNF = document.getElementById("currentJuiceIndex")
@@ -61,7 +61,10 @@ function loadCarousel() {
     currentJuice.textContent = currentJelly.flavor
     currentJuiceImage.src = currentJelly.image
 
-
+    currentJuiceIndexNF.textContent = currentJelly.juiceIndex
+    currentJuiceFlavorNF.textContent = currentJelly.flavor
+    currentJuiceCalories.textContent = currentJelly.calories
+    currentJuiceSugar.textContent = currentJelly.sugar
 }
 
 loadCarousel()
