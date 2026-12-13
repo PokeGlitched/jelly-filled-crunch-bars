@@ -466,5 +466,12 @@ const trackOrder = document.getElementById("trackOrder")
 const trackingResults = document.getElementById("trackingResults")
 
 trackOrder.addEventListener("click", () => {
-
+    let ID = orderIDInput.value
+    trackingResults.textContent = `
+    Your Order Details
+    ID: ${ID}
+    Product: Jelly-Filled Crunch Bars
+    Order Position: Factory, Being Made
+    Order Fufillment Time: 3-5 Non-Business Days (Note: Orders do not go down in time on non-business days.) 
+    `
 })
