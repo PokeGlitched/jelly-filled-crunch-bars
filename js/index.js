@@ -1,3 +1,13 @@
+class jelly {
+    constructor(flavor, image, calories, sugar, juiceIndex) {
+        this.flavor = flavor
+        this.image = image
+        this.calories = calories
+        this.sugar = sugar
+        this.juiceIndex = juiceIndex
+    }
+}
+
 const juiceBTN = document.getElementById("juiceSWITCH")
 const normalBTN = document.getElementById("normalSWITCH")
 const crunchBTN = document.getElementById("crunchSWITCH")
@@ -26,5 +36,5 @@ juicePrevBTN.addEventListener("click", () => {
 })
 
 juiceNextBTN.addEventListener("click", () => {
-    
+
 })
