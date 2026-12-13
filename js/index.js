@@ -114,15 +114,15 @@ class crunch {
 }
 
 crunchFlavors = [
-    new crunch("Granola", 10, Rough, Very),
-    new crunch("Preztel", 4, Salty, Very),
-    new crunch("Rice Krispy", 2, Airy, Very),
-    new crunch("Cornflakes", 8, Toasted, Very),
-    new crunch("Almond", 6, Roasted, Very),
+    new crunch("Granola", 10, "Rough", "Very"),
+    new crunch("Preztel", 4, "Salty", "Very"),
+    new crunch("Rice Krispy", 2, "Airy", "Very"),
+    new crunch("Cornflakes", 8, "Toasted", "Very"),
+    new crunch("Almond", 6, "Roasted", "Very"),
 ]
 
 function loadTable() {
     for (let i = 0; i < crunchFlavors.length; i++) {
-        
+
     }
 }
