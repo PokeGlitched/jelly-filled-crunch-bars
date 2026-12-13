@@ -1,4 +1,4 @@
-class jelly {
+    class jelly {
     constructor(flavor, image, calories, sugar, juiceIndex, description) {
         this.flavor = flavor
         this.image = image
@@ -16,11 +16,11 @@ this.image = "imgs/placeholder.png"
 }
 
 const jellyFlavors = [
-    new jelly("Strawberry", null, 50, 16, 6, "Sweet, fruity, and just soo refreshing"),
-    new jelly("Grape", null, 65, 18, 10, "Eat like a king"),
-    new jelly("Coffee", null, 25, 5, 2, "Kicks you with a bold jolt"),
-    new jelly("Caramel", null, 100, 30, 4, "Rich, sweet, sugary goodness"),
-    new jelly("Apple", null, 50, 12, 8, "Crispy, tart, like Gram's apple pie"),
+    new jelly("Strawberry", "imgs/strawberryJelly.png", 50, 16, 6, "Sweet, fruity, and just soo refreshing"),
+    new jelly("Grape", "imgs/grapeJelly.png", 65, 18, 10, "Eat like a king"),
+    new jelly("Coffee", "imgs/coffeeJelly.png", 25, 5, 2, "Kicks you with a bold jolt"),
+    new jelly("Caramel", "imgs/caramelJelly.png", 100, 30, 4, "Rich, sweet, sugary goodness"),
+    new jelly("Apple", "imgs/appleJelly.png", 50, 12, 8, "Crispy, tart, like Gram's apple pie"),
 ]
 
 const juiceBTN = document.getElementById("juiceSWITCH")
@@ -90,9 +90,9 @@ juiceNextBTN.addEventListener("click", () => {
     loadCarousel()
 })
 
-const quizQuestions = [
+const allQuizQuestions = [
     {
-        question: "What's your favorite flavor to eat?",
+        question: "What's your favorite type of food to eat?",
         answers: [
             {text: "Something fruity", flavor: "Strawberry"},
             {text: "Something royal", flavor: "Grape"},
@@ -101,7 +101,133 @@ const quizQuestions = [
             {text: "Something tart", flavor: "Apple"},
         ]
     },
+    {
+        question: "What's your favorite color of candy or chocolate?",
+        answers: [
+            {text: "Red", flavor: "Strawberry"},
+            {text: "Purple", flavor: "Grape"},
+            {text: "Deep brown", flavor: "Coffee"},
+            {text: "Light brown", flavor: "Caramel"},
+            {text: "Green", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "Which type of hangout seems the most fun to you?",
+        answers: [
+            {text: "A hike through a deep forest", flavor: "Strawberry"},
+            {text: "Touring a royal palace", flavor: "Grape"},
+            {text: "Simple; grab a drink together", flavor: "Coffee"},
+            {text: "Sleepover!", flavor: "Caramel"},
+            {text: "Something absolutely random and unplanned", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "What is you best character trait?",
+        answers: [
+            {text: "Joyfulness", flavor: "Strawberry"},
+            {text: "Regalness", flavor: "Grape"},
+            {text: "My limitless energy!", flavor: "Coffee"},
+            {text: "My sweetness", flavor: "Caramel"},
+            {text: "Curiousity", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "What's your dream job?",
+        answers: [
+            {text: "A cheerleader", flavor: "Strawberry"},
+            {text: "Being a king", flavor: "Grape"},
+            {text: "A pep talker", flavor: "Coffee"},
+            {text: "A therapist", flavor: "Caramel"},
+            {text: "A teacher", flavor: "Apple"},
+        ]
+    },
 ]
+
+let currentQuizQuestion = 0
+let selectedFlavor = null
+let flavorScores = {
+    "Strawberry": 0,
+    "Grape": 0,
+    "Coffee": 0,
+    "Caramel": 0,
+    "Apple": 0
+}
+
+const quizQuestion = document.getElementById("quizQuestion")
+const quizAnswers = document.getElementById("quizAnswers")
+const quizNext = document.getElementById("quizNext")
+const quizResults = document.getElementById("quizResults")
+const quizRestart = document.getElementById("quizRestart")
+
+function loadQuiz() {
+    let currentQuestion = allQuizQuestions[currentQuizQuestion]
+    quizQuestion.textContent = currentQuestion.question
+
+    quizAnswers.innerHTML = ""
+    for (let i = 0; i < currentQuestion.answers.length; i++) {
+        let answer = currentQuestion.answers[i]
+
+        const answerButton = document.createElement("button")
+        answerButton.textContent = answer.text
+
+        quizAnswers.appendChild(answerButton)
+
+        answerButton.addEventListener("click", ()=> {
+            selectedFlavor = answer.flavor
+            quizAnswers.querySelectorAll("button").forEach(button => {
+                button.classList.remove("chosen")
+            })
+            answerButton.classList.add("chosen")
+        })
+    }
+
+}
+
+loadQuiz()
+
+quizNext.addEventListener("click", () => {
+    if (!selectedFlavor) return
+
+    if (currentQuizQuestion === allQuizQuestions.length - 1) {
+        flavorScores[`${selectedFlavor}`] += 1
+
+        selectedFlavor = null
+        
+        let highestFlavor = "Strawberry"
+        for (let flavor in flavorScores) {
+            if (flavorScores[flavor] > flavorScores[highestFlavor])
+                highestFlavor = flavor
+        }
+        quizResults.textContent = `YOUR FLAVOR IS ... ${highestFlavor}`
+        quizNext.classList.add("hidden")
+        quizAnswers.classList.add("hidden")
+        quizQuestion.classList.add("hidden")
+    } else {
+        flavorScores[`${selectedFlavor}`] += 1
+
+        selectedFlavor = null
+        
+        currentQuizQuestion += 1
+
+        loadQuiz()
+    }
+    
+})
+
+quizRestart.addEventListener("click", () => {
+    currentQuizQuestion = 0
+    flavorScores = {
+    "Strawberry": 0,
+    "Grape": 0,
+    "Coffee": 0,
+    "Caramel": 0,
+    "Apple": 0
+    }
+    loadQuiz()
+    quizNext.classList.remove("hidden")
+    quizAnswers.classList.remove("hidden")
+    quizQuestion.classList.remove("hidden")
+})
 
 
 class crunch {
