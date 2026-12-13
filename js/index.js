@@ -89,3 +89,16 @@ juiceNextBTN.addEventListener("click", () => {
     currentJelly = jellyFlavors[currentJuiceIndex]
     loadCarousel()
 })
+
+const quizQuestions = [
+    {
+        question: "What's your favorite flavor to eat?",
+        answers: [
+            {text: "Something fruity", flavor: "Strawberry"},
+            {text: "Something royal", flavor: "Grape"},
+            {text: "Something energizing", flavor: "Coffee"},
+            {text: "Something sweet", flavor: "Caramel"},
+            {text: "Something tart", flavor: "Apple"},
+        ]
+    },
+]
