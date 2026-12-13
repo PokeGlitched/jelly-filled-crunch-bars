@@ -104,6 +104,14 @@ const allQuizQuestions = [
 ]
 
 let currentQuizQuestion = 0
+let selectedFlavor = null
+let flavorScores = {
+    Strawberry: 0,
+    Grape: 0,
+    Coffee: 0,
+    Caramel: 0,
+    Apple: 0
+}
 
 const quizQuestion = document.getElementById("quizQuestions")
 const quizAnswers = document.getElementById("quizAnswers")
@@ -123,5 +131,11 @@ function loadQuiz() {
         answerButton.textContent = answer.text
 
         quizAnswers.appendChild(answerButton)
+
+        answerButton.addEventListener("click", ()=> {
+            selectedFlavor = answer.flavor
+            flavorScores[selectedFlavor] += 1
+        })
     }
+
 }
