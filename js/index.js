@@ -276,3 +276,60 @@ let answersCrunch = document.getElementById("answersCrunch")
 let nextCrunchQuiz = document.getElementById("nextCrunchQuiz")
 let crunchResults = document.getElementById("crunchResults")
 let perfectScore = document.getElementById("perfectScore")
+
+const allCrunchQuestions = [
+    {
+        question: "Which crunch has the highest crumbl-o-meter?",
+        answers: [
+            {text: "Granola", truthiness: "true"},
+            {text: "Preztel", truthiness: "false"},
+            {text: "Rice Krispy", truthiness: "false"},
+            {text: "Cornflakes", truthiness: "false"},
+            {text: "Almond", truthiness: "false"},
+        ]
+    },
+    {
+        question: "Which crunch is part of a partnership with Bellogg? (Hint: B => K)",
+        answers: [
+            {text: "Granola", truthiness: "false"},
+            {text: "Preztel", truthiness: "false"},
+            {text: "Rice Krispy", truthiness: "true"},
+            {text: "Cornflakes", truthiness: "false"},
+            {text: "Almond", truthiness: "false"},
+        ]
+    },
+    {
+        question: "Which crunch is the best morning snack?",
+        answers: [
+            {text: "Granola", truthiness: "false"},
+            {text: "Preztel", truthiness: "false"},
+            {text: "Rice Krispy", truthiness: "false"},
+            {text: "Cornflakes", truthiness: "true"},
+            {text: "Almond", truthiness: "false"},
+        ]
+    },
+    {
+        question: "Which crunch was the 2026 best-seller? (Hint: starts with A)",
+        answers: [
+            {text: "Granola", truthiness: "false"},
+            {text: "Preztel", truthiness: "false"},
+            {text: "Rice Krispy", truthiness: "false"},
+            {text: "Cornflakes", truthiness: "false"},
+            {text: "Almond", truthiness: "true"},
+        ]
+    },
+    {
+        question: "Which crunch has the most salt?",
+        answers: [
+            {text: "Granola", truthiness: "false"},
+            {text: "Preztel", truthiness: "true"},
+            {text: "Rice Krispy", truthiness: "false"},
+            {text: "Cornflakes", truthiness: "false"},
+            {text: "Almond", truthiness: "false"},
+        ]
+    },
+]
+
+function loadGuess() {
+
+}
