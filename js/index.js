@@ -90,7 +90,7 @@ juiceNextBTN.addEventListener("click", () => {
     loadCarousel()
 })
 
-const quizQuestions = [
+const allQuizQuestions = [
     {
         question: "What's your favorite flavor to eat?",
         answers: [
@@ -102,3 +102,11 @@ const quizQuestions = [
         ]
     },
 ]
+
+let currentQuizQuestion = 0
+
+const quizQuestions = document.getElementById("quizQuestions")
+const quizAnswers = document.getElementById("quizAnswers")
+const quizNext = document.getElementById("quizNext")
+const quizResults = document.getElementById("quizResults")
+const quizRestart = document.getElementById("quizRestart")
