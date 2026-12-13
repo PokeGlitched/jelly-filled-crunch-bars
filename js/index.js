@@ -8,8 +8,8 @@ class jelly {
     }
     imageCheck() {
         if (this.image === null) {
-            this.image === "imgs/placeholder.png"
-    }
+            this.image = "imgs/placeholder.png"
+        }
     }
     
 }
