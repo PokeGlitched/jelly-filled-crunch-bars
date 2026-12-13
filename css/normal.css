@@ -3,7 +3,7 @@
   --CourierNew: 'Courier New', Courier, monospace;
 }
 
-main {
+body {
     background-color: #ffe4ca;
     color: #ff5353;
 }
