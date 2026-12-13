@@ -410,23 +410,27 @@ function addBar() {
                 newCell.appendChild(jellyOptions)
             } else if (i === 1) {
                 let crunchOptions = document.createElement("select")
-                for (let j = 0; j < jellyFlavors.length; j++) {
+                for (let j = 0; j < crunchFlavors.length; j++) {
                     let currentCrunch = crunchFlavors[j].crunch
                     let currentOption = document.createElement("option")
                     currentOption.textContent = currentCrunch
-                    crunchOptions.appendChild(currentOption)
+                    crunchOptions.appendChild(currentOption)   
                 }
-                newCell.appendChild(jellyOptions)
+                newCell.appendChild(crunchOptions)
             } else if (i === 2) {
                 let input = document.createElement("input")
                 input.max = 24
-                input.min = 0
+                input.min = 1
+                input.type = "number"
                 input.placeholder = "#?"
+                newCell.appendChild(input)
             } else if (i === 3) {
                 let delBTN = document.createElement("button")
+                delBTN.textContent = "Remove Row?"
                 delBTN.addEventListener("click", () => {
                     newRow.remove()
                 })
+                newCell.appendChild(delBTN)
             }
         }
 }
