@@ -14,7 +14,7 @@ class jelly {
     
 }
 
-jellyFlavors = [
+const jellyFlavors = [
     new jelly("Strawberry", null, 50, 16, 6),
     new jelly("Grape", null, 65, 18, 10),
     new jelly("Coffee", null, 25, 5, 2),
@@ -44,6 +44,17 @@ crunchBTN.addEventListener("click", () => {
 
 const juicePrevBTN = document.getElementById("prevJuice")
 const juiceNextBTN = document.getElementById("nextJuice")
+
+const currentJuice = document.getElementById("currentJuice")
+const currentJuiceImage = document.getElementById("imageJuice")
+
+let currentJuiceIndex = 0
+
+function loadCarousel() {
+    let currentJelly = jellyFlavors[currentJuiceIndex]
+    currentJuice.textContent = currentJelly.name
+    currentJuiceImage.textContent = currentJelly.image
+}
 
 juicePrevBTN.addEventListener("click", () => {
 
