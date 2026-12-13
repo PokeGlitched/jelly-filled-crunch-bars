@@ -52,19 +52,28 @@ let currentJuiceIndex = 0
 let currentJelly = jellyFlavors[currentJuiceIndex]
 
 function loadCarousel() {
-    
     currentJuice.textContent = currentJelly.flavor
     currentJuiceImage.src = currentJelly.image
 }
 
+loadCarousel()
+
 juicePrevBTN.addEventListener("click", () => {
     jellyFlavors[currentJuiceIndex - 1].imageCheck()
+    currentJuiceIndex -= 1
+    if (currentJuiceIndex < 0) {
+        currentJuiceIndex = jellyFlavors.length - 1
+    }
     currentJelly = jellyFlavors[currentJuiceIndex]
     loadCarousel()
 })
 
 juiceNextBTN.addEventListener("click", () => {
     jellyFlavors[currentJuiceIndex + 1].imageCheck()
+    currentJuiceIndex += 1
+    if (currentJuiceIndex > jellyFlavors.length) {
+        currentJuiceIndex = 0
+    }
     currentJelly = jellyFlavors[currentJuiceIndex]
     loadCarousel()
 })
