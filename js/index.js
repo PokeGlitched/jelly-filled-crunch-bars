@@ -121,8 +121,23 @@ crunchFlavors = [
     new crunch("Almond", 6, "Roasted", "Very"),
 ]
 
+const crunchTable = document.getElementById("crunchTable")
+
 function loadTable() {
     for (let i = 0; i < crunchFlavors.length; i++) {
-
+        let currentCrunch = crunchFlavors[i]
+        let newRow = crunchTable.insertRow()
+        for (let j = 0; j < 3; j++) {
+            let newCell = newRow.insertCell()
+            if (i === 0) {
+                newCell.textContent = currentCrunch.crunch
+            } else if (i === 1) {
+                newCell.textContent = currentCrunch.meter
+            } else if (i === 2) {
+                newCell.textContent = currentCrunch.texture
+            } else if (i === 3) {
+                newCell.textContent = currentCrunch.crumbliness
+            }
+        }
     }
 }
