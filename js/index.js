@@ -8,6 +8,14 @@ class jelly {
     }
 }
 
+jellyFlavors = [
+    new jelly(Strawberry, null, 50, 16, 6),
+    new jelly(Grape, null, 65, 18, 10),
+    new jelly(Coffee, null, 25, 5, 2),
+    new jelly(Caramel, null, 100, 30, 4),
+    new jelly(Apple, null, 50, 12, 8),
+]
+
 const juiceBTN = document.getElementById("juiceSWITCH")
 const normalBTN = document.getElementById("normalSWITCH")
 const crunchBTN = document.getElementById("crunchSWITCH")
