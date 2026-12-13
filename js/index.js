@@ -356,3 +356,35 @@ function loadGuess() {
         })
     }
 }
+
+nextCrunchQuiz.addEventListener("click", () => {
+    if (!truthiness) return
+
+    if (currentQuizQuestion === allQuizQuestions.length - 1) {
+        if (truthiness === "true") score++
+        truthiness = null
+        
+        if (score = 5) perfectScore.classList.remove("hidden")
+        quizResults.textContent = `YOUR FLAVOR IS ... ${highestFlavor}`
+        nextCrunchQuiz.classList.add("hidden")
+        questionsCrunch.classList.add("hidden")
+        answersCrunch.classList.add("hidden")
+    } else {
+        if (truthiness === "true") score++
+        truthiness = null
+        
+        currentQuestionIndex += 1
+
+        loadGuess()
+    }
+    
+})
+
+quizRestart.addEventListener("click", () => {
+    currentQuestionIndex = 0
+    scores = 0
+    loadGuess()
+    nextCrunchQuiz.classList.remove("hidden")
+    answersCrunch.classList.remove("hidden")
+    questionsCrunch.classList.remove("hidden")
+})
