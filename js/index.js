@@ -191,7 +191,7 @@ quizNext.addEventListener("click", () => {
     if (currentQuizQuestion === allQuizQuestions.length - 1) {
         let highestFlavor = "Strawberry"
         for (let flavor in flavorScores) {
-            if (flavorScores[flavor] < flavorScores[highestFlavor])
+            if (flavorScores[flavor] > flavorScores[highestFlavor])
                 highestFlavor = flavor
         }
         quizResults.textContent = `YOUR FLAVOR IS ... ${highestFlavor}`
@@ -212,6 +212,13 @@ quizNext.addEventListener("click", () => {
 
 quizRestart.addEventListener("click", () => {
     currentQuizQuestion = 0
+    flavorScores = {
+    "Strawberry": 0,
+    "Grape": 0,
+    "Coffee": 0,
+    "Caramel": 0,
+    "Apple": 0
+    }
     loadQuiz()
     quizNext.classList.remove("hidden")
     quizAnswers.classList.remove("hidden")
