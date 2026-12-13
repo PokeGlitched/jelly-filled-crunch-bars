@@ -105,8 +105,23 @@ const allQuizQuestions = [
 
 let currentQuizQuestion = 0
 
-const quizQuestions = document.getElementById("quizQuestions")
+const quizQuestion = document.getElementById("quizQuestions")
 const quizAnswers = document.getElementById("quizAnswers")
 const quizNext = document.getElementById("quizNext")
 const quizResults = document.getElementById("quizResults")
 const quizRestart = document.getElementById("quizRestart")
+
+function loadQuiz() {
+    let currentQuestion = allQuizQuestions[currentQuizQuestion]
+    quizQuestion.textContent = currentQuestion.question
+
+    quizAnswers.innerHTML = ""
+    for (let i = 0; i < currentQuestion.answers.length; i++) {
+        let answer = currentQuestion.answers[i]
+
+        const answerButton = document.createElement("button")
+        answerButton.textContent = answer.text
+
+        quizAnswers.appendChild(answerButton)
+    }
+}
