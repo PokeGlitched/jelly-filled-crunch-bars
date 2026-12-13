@@ -277,7 +277,9 @@ const nextCrunchQuiz = document.getElementById("nextCrunchQuiz")
 const crunchResults = document.getElementById("crunchResults")
 const perfectScore = document.getElementById("perfectScore")
 
-
+let currentQuestionIndex = 0
+let score = 0
+let truthiness
 
 const allCrunchQuestions = [
     {
@@ -333,5 +335,24 @@ const allCrunchQuestions = [
 ]
 
 function loadGuess() {
+    let currentQuestion = allCrunchQuestions[currentQuestionIndex]
+    questionsCrunch.textContent = currentQuestion.question
 
+    answersCrunch.innerHTML = ""
+    for (let i = 0; i < currentQuestion.answers.length; i++) {
+        let answer = currentQuestion.answers[i]
+
+        const answerButton = document.createElement("button")
+        answerButton.textContent = answer.text
+
+        quizAnswers.appendChild(answerButton)
+
+        answerButton.addEventListener("click", ()=> {
+            truthiness = answer.flavor
+            quizAnswers.querySelectorAll("button").forEach(button => {
+                button.classList.remove("chosen")
+            })
+            answerButton.classList.add("chosen")
+        })
+    }
 }

@@ -60,3 +60,11 @@ td {
     text-align: center;
     padding: 4px;
 }
+
+.hidden {
+    display: none;
+}
+
+.chosen {
+    filter: brightness(70%);
+}
