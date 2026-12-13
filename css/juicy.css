@@ -29,12 +29,6 @@ p {
     font-family: var(--Yusei)
 }
 
-button {
-    background-color: orange;
-    color: black
-
-}
-
 .jellySide {
     display: block;
 }
@@ -45,4 +39,10 @@ button {
 
 .normalSide {
     display: none;
+}
+
+button {
+    background-color: #ff5353;
+    color: #763510;
+    font-family: var(--Yusei);
 }

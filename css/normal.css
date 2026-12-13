@@ -4,8 +4,8 @@
 }
 
 body {
-    background-color: #ffe4ca;
-    color: #ff5353;
+    background-color: #d8d8d8;
+    color: #23221e;
 }
 
 h1 {
@@ -13,12 +13,8 @@ h1 {
 }
 
 p {
-    color: #763510;
+    color: #141211;
     font-family: var(--Trebuchet)
-}
-
-.button {
-    background-color: antiquewhite;
 }
 
 .jellySide {
@@ -31,4 +27,10 @@ p {
 
 .normalSide {
     display: block;
+}
+
+button {
+    color: #d8d8d8;
+    background-color: #141211;
+    font-family: var(--Trebuchet);
 }
