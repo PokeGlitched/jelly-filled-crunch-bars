@@ -444,9 +444,19 @@ addRow.addEventListener("click", addBar)
 const finishOrder = document.getElementById("finishOrder")
 
 finishOrder.addEventListener("click", () => {
-    for (let i = 0; i < orderTable.length; i++) {
-        orderTable.deleteRow(-1)
+    let orderDetails = []
+    
+    for (let i = 1; i < orderTable.rows.length; i++) {
+        let rowDetails = {
+            jelly: orderTable.rows[i].cells[0].querySelector("select").value,
+            crunch: orderTable.rows[i].cells[1].querySelector("select").value,
+            quantity: orderTable.rows[i].cells[2].querySelector("input").value
+        }
+        orderDetails.appendChild(rowDetails)
     }
 
-    
+    for (let i = 1; i < orderTable.rows.length; i++) {
+        orderTable.deleteRow(-1)
+    }
+    orderTable.deleteRow(-1)
 })
