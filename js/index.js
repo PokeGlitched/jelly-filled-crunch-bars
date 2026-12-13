@@ -189,6 +189,10 @@ quizNext.addEventListener("click", () => {
     if (!selectedFlavor) return
 
     if (currentQuizQuestion === allQuizQuestions.length - 1) {
+        flavorScores[`${selectedFlavor}`] += 1
+
+        selectedFlavor = null
+        
         let highestFlavor = "Strawberry"
         for (let flavor in flavorScores) {
             if (flavorScores[flavor] > flavorScores[highestFlavor])
