@@ -44,3 +44,17 @@ button {
     color: #142d6d;
     font-family: var(--Cousine);
 }
+
+th {
+    font-family: var(--SpaceGrotesk);
+    border-color: #389dab;
+    border: 1px;
+    text-align: center;
+}
+
+td {
+    font-family: var(--Cousine);
+    border-color: #389dab;
+    border: 1px;
+    text-align: center;
+}

@@ -127,17 +127,19 @@ function loadTable() {
     for (let i = 0; i < crunchFlavors.length; i++) {
         let currentCrunch = crunchFlavors[i]
         let newRow = crunchTable.insertRow()
-        for (let j = 0; j < 3; j++) {
+        for (let j = 0; j < 4; j++) {
             let newCell = newRow.insertCell()
-            if (i === 0) {
+            if (j === 0) {
                 newCell.textContent = currentCrunch.crunch
-            } else if (i === 1) {
+            } else if (j === 1) {
                 newCell.textContent = currentCrunch.meter
-            } else if (i === 2) {
+            } else if (j === 2) {
                 newCell.textContent = currentCrunch.texture
-            } else if (i === 3) {
+            } else if (j === 3) {
                 newCell.textContent = currentCrunch.crumbliness
             }
         }
     }
 }
+
+loadTable()
