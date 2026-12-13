@@ -143,3 +143,10 @@ function loadTable() {
 }
 
 loadTable()
+
+
+let questionsCrunch = document.getElementById("questionsCrunch")
+let answersCrunch = document.getElementById("answersCrunch")
+let nextCrunchQuiz = document.getElementById("nextCrunchQuiz")
+let crunchResults = document.getElementById("crunchResults")
+let perfectScore = document.getElementById("perfectScore")
