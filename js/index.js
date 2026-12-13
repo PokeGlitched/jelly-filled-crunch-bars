@@ -440,3 +440,13 @@ addBar()
 const addRow = document.getElementById("addRow")
 
 addRow.addEventListener("click", addBar)
+
+const finishOrder = document.getElementById("finishOrder")
+
+finishOrder.addEventListener("click", () => {
+    for (let i = 0; i < orderTable.length; i++) {
+        orderTable.deleteRow(-1)
+    }
+
+    
+})
