@@ -16,11 +16,11 @@ this.image = "imgs/placeholder.png"
 }
 
 const jellyFlavors = [
-    new jelly("Strawberry", null, 50, 16, 6, "Sweet, fruity, and just soo refreshing"),
-    new jelly("Grape", null, 65, 18, 10, "Eat like a king"),
-    new jelly("Coffee", null, 25, 5, 2, "Kicks you with a bold jolt"),
-    new jelly("Caramel", null, 100, 30, 4, "Rich, sweet, sugary goodness"),
-    new jelly("Apple", null, 50, 12, 8, "Crispy, tart, like Gram's apple pie"),
+    new jelly("Strawberry", imgs/strawberryJelly.png, 50, 16, 6, "Sweet, fruity, and just soo refreshing"),
+    new jelly("Grape", imgs/grapeJelly.png, 65, 18, 10, "Eat like a king"),
+    new jelly("Coffee", imgs/coffeeJelly.png, 25, 5, 2, "Kicks you with a bold jolt"),
+    new jelly("Caramel", imgs/caramelJelly.png, 100, 30, 4, "Rich, sweet, sugary goodness"),
+    new jelly("Apple", imgs/appleJelly.png, 50, 12, 8, "Crispy, tart, like Gram's apple pie"),
 ]
 
 const juiceBTN = document.getElementById("juiceSWITCH")
