@@ -46,3 +46,9 @@ button {
     color: #763510;
     font-family: var(--Yusei);
 }
+
+#imageJuice {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}

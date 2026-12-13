@@ -52,9 +52,9 @@ let currentJuiceIndex = 0
 let currentJelly = jellyFlavors[currentJuiceIndex]
 
 function loadCarousel() {
+    jellyFlavors[currentJuiceIndex].imageCheck()
     currentJuice.textContent = currentJelly.flavor
     currentJuiceImage.src = currentJelly.image
-    jellyFlavors[currentJuiceIndex].imageCheck()
 }
 
 loadCarousel()
