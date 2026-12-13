@@ -1,10 +1,11 @@
     class jelly {
-    constructor(flavor, image, calories, sugar, juiceIndex) {
+    constructor(flavor, image, calories, sugar, juiceIndex, description) {
         this.flavor = flavor
         this.image = image
         this.calories = calories
         this.sugar = sugar
         this.juiceIndex = juiceIndex
+        this.description = description
     }
     imageCheck() {
         if (this.image === null) {
@@ -15,11 +16,11 @@ this.image = "imgs/placeholder.png"
 }
 
 const jellyFlavors = [
-    new jelly("Strawberry", null, 50, 16, 6),
-    new jelly("Grape", null, 65, 18, 10),
-    new jelly("Coffee", null, 25, 5, 2),
-    new jelly("Caramel", null, 100, 30, 4),
-    new jelly("Apple", null, 50, 12, 8),
+    new jelly("Strawberry", null, 50, 16, 6, "Sweet, fruity, and just soo refreshing"),
+    new jelly("Grape", null, 65, 18, 10, "Eat like a king"),
+    new jelly("Coffee", null, 25, 5, 2, "Kicks you with a bold jolt"),
+    new jelly("Caramel", null, 100, 30, 4, "Rich, sweet, sugary goodness"),
+    new jelly("Apple", null, 50, 12, 8, "Crispy, tart, like Gram's apple pie"),
 ]
 
 const juiceBTN = document.getElementById("juiceSWITCH")
@@ -47,6 +48,7 @@ const juiceNextBTN = document.getElementById("nextJuice")
 
 const currentJuice = document.getElementById("currentJuice")
 const currentJuiceImage = document.getElementById("imageJuice")
+const currentDescription = document.getElementById("juiceDescription")
 
 let currentJuiceIndex = 0
 let currentJelly = jellyFlavors[currentJuiceIndex]
@@ -60,6 +62,7 @@ function loadCarousel() {
     jellyFlavors[currentJuiceIndex].imageCheck()
     currentJuice.textContent = currentJelly.flavor
     currentJuiceImage.src = currentJelly.image
+    currentDescription.textContent = currentJelly.description
 
     currentJuiceIndexNF.textContent = currentJelly.juiceIndex
     currentJuiceFlavorNF.textContent = currentJelly.flavor
