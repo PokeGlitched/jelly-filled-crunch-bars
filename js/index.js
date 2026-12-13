@@ -53,7 +53,7 @@ let currentJuiceIndex = 0
 function loadCarousel() {
     let currentJelly = jellyFlavors[currentJuiceIndex]
     currentJuice.textContent = currentJelly.flavor
-    currentJuiceImage.textContent = currentJelly.image
+    currentJuiceImage.src = currentJelly.image
 }
 
 juicePrevBTN.addEventListener("click", () => {
