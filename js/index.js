@@ -49,17 +49,22 @@ const currentJuice = document.getElementById("currentJuice")
 const currentJuiceImage = document.getElementById("imageJuice")
 
 let currentJuiceIndex = 0
+let currentJelly = jellyFlavors[currentJuiceIndex]
 
 function loadCarousel() {
-    let currentJelly = jellyFlavors[currentJuiceIndex]
+    
     currentJuice.textContent = currentJelly.flavor
     currentJuiceImage.src = currentJelly.image
 }
 
 juicePrevBTN.addEventListener("click", () => {
-
+    jellyFlavors[currentJuiceIndex - 1].imageCheck()
+    currentJelly = jellyFlavors[currentJuiceIndex]
+    loadCarousel()
 })
 
 juiceNextBTN.addEventListener("click", () => {
-
+    jellyFlavors[currentJuiceIndex + 1].imageCheck()
+    currentJelly = jellyFlavors[currentJuiceIndex]
+    loadCarousel()
 })
