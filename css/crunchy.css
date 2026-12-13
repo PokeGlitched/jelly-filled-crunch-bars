@@ -14,7 +14,7 @@
 }
 
 body {
-    color: #142d6d;
+    color: #1c409c;
     background-color: #030021;
 }
 
@@ -48,13 +48,15 @@ button {
 th {
     font-family: var(--SpaceGrotesk);
     border-color: #389dab;
-    border: 1px;
+    border: 1px solid #389dab;
     text-align: center;
+    padding: 4px;
 }
 
 td {
     font-family: var(--Cousine);
     border-color: #389dab;
-    border: 1px;
+    border: 1px solid #389dab;
     text-align: center;
+    padding: 4px;
 }
