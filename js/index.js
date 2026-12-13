@@ -70,7 +70,7 @@ juicePrevBTN.addEventListener("click", () => {
 
 juiceNextBTN.addEventListener("click", () => {
     currentJuiceIndex += 1
-    if (currentJuiceIndex >= jellyFlavors.length - 1) {
+    if (currentJuiceIndex >= jellyFlavors.length) {
         currentJuiceIndex = 0
     }
     currentJelly = jellyFlavors[currentJuiceIndex]
