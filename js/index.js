@@ -383,9 +383,12 @@ nextCrunchQuiz.addEventListener("click", () => {
 
 restartCrunchQ.addEventListener("click", () => {
     currentQuestionIndex = 0
-    scores = 0
+    score = 0
     loadGuess()
     nextCrunchQuiz.classList.remove("hidden")
     answersCrunch.classList.remove("hidden")
     questionsCrunch.classList.remove("hidden")
+    crunchResults.textContent = "You got ... (finish quiz once!) out of 5 answers right!"
 })
+
+loadGuess()
