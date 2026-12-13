@@ -276,6 +276,7 @@ const answersCrunch = document.getElementById("answersCrunch")
 const nextCrunchQuiz = document.getElementById("nextCrunchQuiz")
 const crunchResults = document.getElementById("crunchResults")
 const perfectScore = document.getElementById("perfectScore")
+const restartCrunchQ = document.getElementById("restartCrunchQ")
 
 let currentQuestionIndex = 0
 let score = 0
@@ -345,11 +346,11 @@ function loadGuess() {
         const answerButton = document.createElement("button")
         answerButton.textContent = answer.text
 
-        quizAnswers.appendChild(answerButton)
+        answersCrunch.appendChild(answerButton)
 
         answerButton.addEventListener("click", ()=> {
-            truthiness = answer.flavor
-            quizAnswers.querySelectorAll("button").forEach(button => {
+            truthiness = answer.truthiness
+            answersCrunch.querySelectorAll("button").forEach(button => {
                 button.classList.remove("chosen")
             })
             answerButton.classList.add("chosen")
@@ -360,12 +361,12 @@ function loadGuess() {
 nextCrunchQuiz.addEventListener("click", () => {
     if (!truthiness) return
 
-    if (currentQuizQuestion === allQuizQuestions.length - 1) {
+    if (currentQuestionIndex === allCrunchQuestions.length - 1) {
         if (truthiness === "true") score++
         truthiness = null
         
-        if (score = 5) perfectScore.classList.remove("hidden")
-        quizResults.textContent = `YOUR FLAVOR IS ... ${highestFlavor}`
+        if (score === 5) perfectScore.classList.remove("hidden")
+        crunchResults.textContent = `You got ${score} out of 5 answers right!`
         nextCrunchQuiz.classList.add("hidden")
         questionsCrunch.classList.add("hidden")
         answersCrunch.classList.add("hidden")
@@ -380,7 +381,7 @@ nextCrunchQuiz.addEventListener("click", () => {
     
 })
 
-quizRestart.addEventListener("click", () => {
+restartCrunchQ.addEventListener("click", () => {
     currentQuestionIndex = 0
     scores = 0
     loadGuess()
