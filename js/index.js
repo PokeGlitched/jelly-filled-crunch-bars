@@ -17,3 +17,14 @@ crunchBTN.addEventListener("click", () => {
     let currentStyle = "css/crunchy.css"
     currentStyleSheet.href = currentStyle
 })
+
+const juicePrevBTN = document.getElementById("prevJuice")
+const juiceNextBTN = document.getElementById("nextJuice")
+
+juicePrevBTN.addEventListener("click", () => {
+
+})
+
+juiceNextBTN.addEventListener("click", () => {
+    
+})
