@@ -392,3 +392,9 @@ restartCrunchQ.addEventListener("click", () => {
 })
 
 loadGuess()
+
+const orderTable = document.getElementById("orderTable")
+
+function addBar() {
+
+}
