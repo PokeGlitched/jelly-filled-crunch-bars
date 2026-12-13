@@ -92,13 +92,53 @@ juiceNextBTN.addEventListener("click", () => {
 
 const allQuizQuestions = [
     {
-        question: "What's your favorite flavor to eat?",
+        question: "What's your favorite type of food to eat?",
         answers: [
             {text: "Something fruity", flavor: "Strawberry"},
             {text: "Something royal", flavor: "Grape"},
             {text: "Something energizing", flavor: "Coffee"},
             {text: "Something sweet", flavor: "Caramel"},
             {text: "Something tart", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "What's your favorite color of candy or chocolate?",
+        answers: [
+            {text: "Red", flavor: "Strawberry"},
+            {text: "Purple", flavor: "Grape"},
+            {text: "Deep brown", flavor: "Coffee"},
+            {text: "Light brown", flavor: "Caramel"},
+            {text: "Green", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "Which type of hangout seems the most fun to you?",
+        answers: [
+            {text: "A hike through a deep forest", flavor: "Strawberry"},
+            {text: "Touring a royal palace", flavor: "Grape"},
+            {text: "Simple; grab a drink together", flavor: "Coffee"},
+            {text: "Sleepover!", flavor: "Caramel"},
+            {text: "Something absolutely random and unplanned", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "What is you best character trait?",
+        answers: [
+            {text: "Joyfulness", flavor: "Strawberry"},
+            {text: "Regalness", flavor: "Grape"},
+            {text: "My limitless energy!", flavor: "Coffee"},
+            {text: "My sweetness", flavor: "Caramel"},
+            {text: "Curiousity", flavor: "Apple"},
+        ]
+    },
+    {
+        question: "What's your dream job?",
+        answers: [
+            {text: "A cheerleader", flavor: "Strawberry"},
+            {text: "Being a king", flavor: "Grape"},
+            {text: "A pep talker", flavor: "Coffee"},
+            {text: "A therapist", flavor: "Caramel"},
+            {text: "A teacher", flavor: "Apple"},
         ]
     },
 ]
@@ -151,6 +191,8 @@ quizNext.addEventListener("click", () => {
     flavorScores[`${selectedFlavor}`] += 1
 
     selectedFlavor = null
+    
+    currentQuizQuestion += 1
 
     loadQuiz()
 })
