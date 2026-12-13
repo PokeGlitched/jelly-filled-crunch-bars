@@ -8,7 +8,7 @@ class jelly {
     }
     imageCheck() {
         if (this.image === null) {
-            this.image = "imgs/placeholder.png"
+this.image = "imgs/placeholder.png"
         }
     }
     
@@ -76,3 +76,8 @@ juiceNextBTN.addEventListener("click", () => {
     currentJelly = jellyFlavors[currentJuiceIndex]
     loadCarousel()
 })
+
+const cuurentJuiceFlavorNF = document.getElementById("currentJuiceTable")
+const currentJuiceCalories = document.getElementById("currentJuiceCalories")
+const currentJuiceSugar = document.getElementById("currentJuiceSugar")
+const currentJuiceIndexNF = document.getElementById("currentJuiceIndex")
