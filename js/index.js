@@ -239,7 +239,7 @@ class crunch {
     }
 }
 
-crunchFlavors = [
+const crunchFlavors = [
     new crunch("Granola", 10, "Rough", "Very"),
     new crunch("Preztel", 4, "Salty", "Very"),
     new crunch("Rice Krispy", 2, "Airy", "Very"),
@@ -396,5 +396,39 @@ loadGuess()
 const orderTable = document.getElementById("orderTable")
 
 function addBar() {
-
+    let newRow = orderTable.insertRow()
+    for (let i = 0; i < 4; i++) {
+            let newCell = newRow.insertCell()
+            if (i === 0) {
+                let jellyOptions = document.createElement("select")
+                for (let j = 0; j < jellyFlavors.length; j++) {
+                    let currentJelly = jellyFlavors[j].flavor
+                    let currentOption = document.createElement("option")
+                    currentOption.textContent = currentJelly
+                    jellyOptions.appendChild(currentOption)
+                }
+                newCell.appendChild(jellyOptions)
+            } else if (j === 1) {
+                let crunchOptions = document.createElement("select")
+                for (let j = 0; j < jellyFlavors.length; j++) {
+                    let currentCrunch = crunchFlavors[j].crunch
+                    let currentOption = document.createElement("option")
+                    currentOption.textContent = currentCrunch
+                    crunchOptions.appendChild(currentOption)
+                }
+                newCell.appendChild(jellyOptions)
+            } else if (j === 2) {
+                let input = document.createElement("input")
+                input.max = 24
+                input.min = 0
+                input.placeholder = "#?"
+            } else if (j === 3) {
+                let delBTN = document.createElement("button")
+                delBTN.addEventListener("click", () => {
+                    newRow.remove()
+                })
+            }
+        }
 }
+
+addBar()
