@@ -1,4 +1,4 @@
-class jelly {
+    class jelly {
     constructor(flavor, image, calories, sugar, juiceIndex) {
         this.flavor = flavor
         this.image = image
@@ -51,10 +51,17 @@ const currentJuiceImage = document.getElementById("imageJuice")
 let currentJuiceIndex = 0
 let currentJelly = jellyFlavors[currentJuiceIndex]
 
+const cuurentJuiceFlavorNF = document.getElementById("currentJuiceTable")
+const currentJuiceCalories = document.getElementById("currentJuiceCalories")
+const currentJuiceSugar = document.getElementById("currentJuiceSugar")
+const currentJuiceIndexNF = document.getElementById("currentJuiceIndex")
+
 function loadCarousel() {
     jellyFlavors[currentJuiceIndex].imageCheck()
     currentJuice.textContent = currentJelly.flavor
     currentJuiceImage.src = currentJelly.image
+
+
 }
 
 loadCarousel()
@@ -76,8 +83,3 @@ juiceNextBTN.addEventListener("click", () => {
     currentJelly = jellyFlavors[currentJuiceIndex]
     loadCarousel()
 })
-
-const cuurentJuiceFlavorNF = document.getElementById("currentJuiceTable")
-const currentJuiceCalories = document.getElementById("currentJuiceCalories")
-const currentJuiceSugar = document.getElementById("currentJuiceSugar")
-const currentJuiceIndexNF = document.getElementById("currentJuiceIndex")
