@@ -1,4 +1,4 @@
-    class jelly {
+class jelly {
     constructor(flavor, image, calories, sugar, juiceIndex, description) {
         this.flavor = flavor
         this.image = image
@@ -102,3 +102,27 @@ const quizQuestions = [
         ]
     },
 ]
+
+
+class crunch {
+    constructor(crunch, meter, texture, crumbliness) {
+        this.crunch = crunch
+        this.meter = meter
+        this.texture = texture
+        this.crumbliness = crumbliness
+    }
+}
+
+crunchFlavors = [
+    new crunch("Granola", 10, Rough, Very),
+    new crunch("Preztel", 4, Salty, Very),
+    new crunch("Rice Krispy", 2, Airy, Very),
+    new crunch("Cornflakes", 8, Toasted, Very),
+    new crunch("Almond", 6, Roasted, Very),
+]
+
+function loadTable() {
+    for (let i = 0; i < crunchFlavors.length; i++) {
+        
+    }
+}
