@@ -452,7 +452,7 @@ finishOrder.addEventListener("click", () => {
             crunch: orderTable.rows[i].cells[1].querySelector("select").value,
             quantity: orderTable.rows[i].cells[2].querySelector("input").value
         }
-        orderDetails.appendChild(rowDetails)
+        orderDetails.push(rowDetails)
     }
 
     for (let i = 1; i < orderTable.rows.length; i++) {
