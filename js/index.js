@@ -460,3 +460,11 @@ finishOrder.addEventListener("click", () => {
     }
     orderTable.deleteRow(-1)
 })
+
+const orderIDInput = document.getElementById("orderInputID")
+const trackOrder = document.getElementById("trackOrder")
+const trackingResults = document.getElementById("trackingResults")
+
+trackOrder.addEventListener("click", () => {
+
+})
