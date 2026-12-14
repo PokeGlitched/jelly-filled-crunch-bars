@@ -564,9 +564,9 @@ function displayOrderHistory() {
         let line1 = document.createElement("p")
         line1.textContent = `Total Bars: ${currentHistOrder.totalBars}. Subtotal: ${currentHistOrder.subtotal}`
         currentLine.appendChild(line1)
-        for (let j = 0; j < orderHistory.items.length; j++) {
+        for (let j = 0; j < currentHistOrder.items.length; j++) {
             let currentItemP = document.createElement("p")
-            let currentItem = orderHistory.items[i]
+            let currentItem = currentHistOrder.items[j]
             currentItemP.textContent = `Jelly: ${currentItem.jelly}, Crunch: ${currentItem.crunch}, Quantity: ${currentItem.quantity}`
             currentLine.appendChild(currentItemP)
         }
