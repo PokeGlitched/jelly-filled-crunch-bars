@@ -442,6 +442,7 @@ const addRow = document.getElementById("addRow")
 addRow.addEventListener("click", addBar)
 
 const finishOrder = document.getElementById("finishOrder")
+const orderConfirmation = document.getElementById("orderConfirmation")
 
 finishOrder.addEventListener("click", () => {
     let orderDetails = []
@@ -454,6 +455,8 @@ finishOrder.addEventListener("click", () => {
         }
         orderDetails.push(rowDetails)
     }
+    
+    orderConfirmation.innerHTML = ''
 
     console.log(orderDetails)
 
