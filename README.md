@@ -4,6 +4,9 @@ Just kidding, I lied.
 This product website was my week 7 Terra project. I wanted to try my hand at making a real website, so I did!
 This website is all about selling my fake jelly filled crunch bars, and I made it after one of my friends (annoyingly) made his business's website entirely with AI. I wanted to see what I could do without totally relying on AI.
 
+## DISCLAIMER
+I mention this multiple times in the README, but the entire website is fake. DO NOT pay anybody anything to get anything from this website (and don't hold me accountable either lol!)
+
 ## Languages/Programs Used
 In this project, I used HTML, JS, CSS.
 In addition, I also used lots of websites to build this one, including the following
@@ -40,9 +43,18 @@ As long as you don't sell this to others or take full credit for the original pr
 ## Roadmap
 After 12/13/2026, this project will no longer be updated. Feel free to fork and make it your own.
 
+Potential Features to Add
+- Mobile Compatibitiy
+- Code Refactoring / Cleanup
+- Better UI
+
 ## Notes
 - All phone numbers used are fake; do not call them.
 - Nothing will actually arrive, the entire website is fake.
 
 ## Screenies
 ![GIF Showing Title Screen Changes](imgs/titleChange.gif)
+
+## Credit
+Shoutout to the local Golden Boot Bakery for the idea!
+(not sharing link to website cuz it'll dox me lol)
