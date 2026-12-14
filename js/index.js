@@ -495,7 +495,9 @@ finishOrder.addEventListener("click", () => {
     let header = document.createElement("h1")
     header.textContent = "Your Order Has Been Received!"
     orderConfirmation.appendChild(header)
-
+    let customer = document.createElement("p")
+    customer.textContent = "CUSTOMER RECEIPT"
+    orderConfirmation.appendChild(customer)
     let id = document.createElement("p")
     let ID = `JFC-${Math.floor(Math.random() * 1000000)}`
     id.textContent = `Your Order ID is: ${ID}`
@@ -511,6 +513,8 @@ finishOrder.addEventListener("click", () => {
     conformationStats.textContent = `
     Total Bars: ${totalBars}
     TOTAL: $${subtotal.toFixed(2)}
+
+    Thank you for shopping with us! :)
     `
     orderConfirmation.appendChild(conformationStats)
     console.log(orderDetails)
