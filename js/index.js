@@ -396,6 +396,18 @@ loadGuess()
 const orderTable = document.getElementById("orderTable")
 const price = 2.50
 
+function updateCart() {
+    let totalBars = 0
+    let subtotal = 0
+    for (let i = 1; i < orderTable.rows.length; i++) {
+        let lineQuantity = orderTable.rows[i].cells[2].querySelector("input").value
+        let linePrice = lineQuantity * price
+        orderTable.rows[i].cells[2].querySelector("p").textContent = `$${linePrice}`
+        subtotal += linePrice
+    }
+    totalBars = subtotal / price
+}
+
 function addBar() {
     let newRow = orderTable.insertRow()
     for (let i = 0; i < 6; i++) {
