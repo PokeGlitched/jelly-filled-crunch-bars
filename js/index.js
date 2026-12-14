@@ -483,10 +483,9 @@ finishOrder.addEventListener("click", () => {
             crunch: orderTable.rows[i].cells[1].querySelector("select").value,
             quantity: orderTable.rows[i].cells[2].querySelector("input").value
         }
-        if (!rowDetails.quantity) continue
-        orderDetails.push(rowDetails)
+        if (rowDetails.quantity) orderDetails.push(rowDetails)
     }
-    if (orderDetails.length = 0) {
+    if (orderDetails.length < 1) {
         orderConfirmation.textContent = "Sorry, but this order is invalid. Make sure to place a valid amount of bars in the cart, and try again!"
         return
     }
