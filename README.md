@@ -29,3 +29,17 @@ All fonts used in this project fall under either the SIL OPEN FONT LICENSE Versi
 
 - Courier New
 - Trebuchet
+
+## How To Use
+Go to https://pokeglitched.github.io/jelly-filled-crunch-bars/
+If you want to get it locally, simply copy the files and use them - no extra installations needed.
+
+## License
+As long as you don't sell this to others or take full credit for the original project, IDRC how you use it.
+
+## Roadmap
+After 12/13/2026, this project will no longer be updated. Feel free to fork and make it your own.
+
+## Notes
+- All phone numbers used are fake; do not call them.
+- Nothing will actually arrive, the entire website is fake.
