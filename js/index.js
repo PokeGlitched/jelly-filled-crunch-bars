@@ -457,6 +457,9 @@ finishOrder.addEventListener("click", () => {
     }
 
     orderConfirmation.innerHTML = ''
+    let header = document.createElement("h1")
+    header.textContent = "Your Order Has Been Recieved!"
+    orderConfirmation.appendChild(header)
     for (let i = 0; i < orderDetails.length; i++) {
         let currentBar = document.createElement("p")
         currentBar.textContent = `Jelly: ${orderDetails[i].jelly}, Crunch: ${orderDetails[i].crunch}, Quantity: ${orderDetails[i].quantity}`
