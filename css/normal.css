@@ -107,8 +107,8 @@ input, select {
 }
 
 @media print {
-    all {
-        visibility: none;
+    body, body * {
+        visibility: hidden;
     };
     #orderConfirmation, #orderConfirmation * {
         visibility: visible;
