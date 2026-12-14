@@ -440,15 +440,16 @@ function addBar() {
                 input.min = 1
                 input.type = "number"
                 input.placeholder = "#?"
+                input.addEventListener("input", updateCart)
                 newCell.appendChild(input)
             } else if (i === 3) {
                 let priceText = document.createElement("p")
-                priceText.textContent = `${price} per bar`
+                priceText.textContent = `${price.toFixed(2)} per bar`
                 newCell.appendChild(priceText)
             } else if (i === 4) {
                 let subtotalText = document.createElement("p")
                 subtotalText.textContent = `$0.00`
-                subtotalText.addEventListener("input", updateCart)
+                newCell.appendChild(subtotalText)
             } else if (i === 5) {
                 let delBTN = document.createElement("button")
                 delBTN.textContent = "Remove Row?"
