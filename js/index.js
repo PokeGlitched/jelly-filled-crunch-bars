@@ -465,10 +465,9 @@ finishOrder.addEventListener("click", () => {
 
     console.log(orderDetails)
 
-    for (let i = 1; i < orderTable.rows.length; i++) {
+    while (orderTable.rows.length > 1) {
         orderTable.deleteRow(-1)
     }
-    orderTable.deleteRow(-1)
 })
 
 const orderIDInput = document.getElementById("orderInputID")
