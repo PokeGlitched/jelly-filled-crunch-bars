@@ -9,7 +9,7 @@ I mention this multiple times in the README, but the entire website is fake. DO 
 
 ## Languages/Programs Used
 In this project, I used HTML, JS, CSS.
-In addition, I also used lots of websites to build this one, including the following
+In addition, I also used lots of websites to build this one, including the following:
 - Canva
 - FontGauntlet
 - Kleki
@@ -20,11 +20,11 @@ I used (a little bit of) AI to make this project. THis was a new experience for 
 1. Help me plan my project before starting.
 2. Help me understand how to write functions if they were really complicated.
 3. Keep track of time.
-4. Debug
+4. Debug my code.
 If this goes against any HC policies, I am deeply sorry and will understand if I get docked. However, I never asked AI to write code, and only once used AI to directly enhance code (loadQuiz function).
 
 ## Font Credit
-All fonts used in this project fall under either the SIL OPEN FONT LICENSE Version 1.1 or as CSS basic fonts. While no credit is required, I will still name the fonts and creators here for anyone to use. The first four fonts are available on Google Fonts
+All fonts used in this project fall under either the SIL OPEN FONT LICENSE Version 1.1 or as CSS basic fonts. While no credit is required, I will still name the fonts and creators here for anyone to use. The first four fonts are available on Google Fonts, and the other two are available in CSS.
 - Cousine by Steve Matteson
 - DynaPuff by Toshi Omagariand  Jennifer Daniel
 - Space Grotesk by Florian Karsten (website is floriankarsten.github.io/space-grotesk)
@@ -34,7 +34,7 @@ All fonts used in this project fall under either the SIL OPEN FONT LICENSE Versi
 - Trebuchet
 
 ## How To Use
-Go to https://pokeglitched.github.io/jelly-filled-crunch-bars/
+Go to https://pokeglitched.github.io/jelly-filled-crunch-bars/ to use my website.
 If you want to get it locally, simply copy the files and use them - no extra installations needed.
 
 ## License
