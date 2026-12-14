@@ -553,15 +553,27 @@ function displayOrderHistory() {
     previousOrders.innerHTML = ""
     if (orderHistory == null) {
         previousOrders.textContent = "No historical orders yet - place the first one today!"
-    }
-    for (let i = 0; i < orderHistory.length; i++) {
+        return
+    } else {
+        for (let i = 0; i < orderHistory.length; i++) {
         let currentHistOrder = orderHistory[i]
         let currentLine = document.createElement("div")
         let currentHeader = document.createElement("h1")
         currentHeader.textContent = currentHistOrder.id
-        currentLine.textContent = `Order : ${currentHistOrder.jelly}, Crunch: ${currentHistOrder.crunch}, Quantity, ${currentHistOrder.quantity}`
+        currentLine.appendChild(currentHeader)
+        let line1 = document.createElement("p")
+        line1.textContent = `Total Bars: ${currentHistOrder.totalBars}. Subtotal: ${currentHistOrder.subtotal}`
+        currentLine.appendChild(line1)
+        for (let j = 0; j < orderHistory.items.length; j++) {
+            let currentItemP = document.createElement("p")
+            let currentItem = orderHistory.items[i]
+            currentItemP.textContent = `Jelly: ${currentItem.jelly}, Crunch: ${currentItem.crunch}, Quantity: ${currentItem.quantity}`
+            currentLine.appendChild(currentItemP)
+        }
         previousOrders.appendChild(currentLine)
     }
+    }
+    
 }
 
 
