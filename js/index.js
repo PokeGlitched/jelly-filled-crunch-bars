@@ -395,6 +395,8 @@ loadGuess()
 
 const orderTable = document.getElementById("orderTable")
 const price = 2.50
+const totalBarsP = document.getElementById("totalBars")
+const cartSubtotal = document.getElementById("cartSubtotal")
 
 function updateCart() {
     let totalBars = 0
