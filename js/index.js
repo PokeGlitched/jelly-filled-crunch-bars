@@ -522,3 +522,14 @@ trackOrder.addEventListener("click", () => {
     Order Fufillment Time: 3-5 Non-Business Days (Note: Orders do not go down in time on non-business days.) 
     `
 })
+
+let savedHistory = localStorage.getItem("orderHistory")
+const previousOrders = document.getElementById("orderHistory")
+
+function grabHistory() {
+
+}
+
+let orderHistory = []
+
+
