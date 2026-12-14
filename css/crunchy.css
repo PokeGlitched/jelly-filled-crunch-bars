@@ -10,12 +10,15 @@
 
 :root {
   --Cousine: 'Cousine', sans-serif;
-  --SpaceGrotesk: 'SpaceGrotesk', sans-serif
+  --SpaceGrotesk: 'SpaceGrotesk', sans-serif;
+  --background: #030021;
+  --text: #389dab;
 }
 
 body {
-    color: #1c409c;
-    background-color: #030021;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--Cousine);
 }
 
 body, body * {
@@ -31,9 +34,14 @@ h1 {
     font-family: var(--SpaceGrotesk);
 }
 
+.title {
+    text-align: center;
+    font-size: 64px;
+}
+
 p {
-    color: #389dab;
-    font-family: var(--Cousine);
+    color: var(--text);
+    font-family: var(--Cousine)
 }
 
 .jellySide {
@@ -49,9 +57,21 @@ p {
 }
 
 button {
-    background-color: #389dab;
-    color: #142d6d;
+    color: var(--background);
+    background-color: var(--text);
     font-family: var(--Cousine);
+    border-radius: 4px;
+    padding: 4px;
+    border: none;
+    margin: 4px;
+    gap: 4px;
+    padding: 4px;
+}
+
+button:hover {
+    filter: brightness(70%);
+    transform: scale(1.01);
+    transition: 0.2s;
 }
 
 th {
