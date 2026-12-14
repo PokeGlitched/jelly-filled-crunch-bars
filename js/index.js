@@ -476,22 +476,26 @@ finishOrder.addEventListener("click", () => {
     let orderDetails = []
     let totalBars = 0
     let subtotal = 0
-
+    orderConfirmation.innerHTML = ''
     for (let i = 1; i < orderTable.rows.length; i++) {
         let rowDetails = {
             jelly: orderTable.rows[i].cells[0].querySelector("select").value,
             crunch: orderTable.rows[i].cells[1].querySelector("select").value,
             quantity: orderTable.rows[i].cells[2].querySelector("input").value
         }
+        if (!rowDetails.quantity) continue
         orderDetails.push(rowDetails)
+    }
+    if (orderDetails.length = 0) {
+        orderConfirmation.textContent = "Sorry, but this order is invalid. Make sure to place a valid amount of bars in the cart, and try again!"
+        return
     }
     for (let i = 0; i < orderDetails.length; i++){
         let quantity = Number(orderDetails[i].quantity)
         totalBars += quantity
-        
     }
     subtotal = totalBars * price
-    orderConfirmation.innerHTML = ''
+    
     let header = document.createElement("h1")
     header.textContent = "Your Order Has Been Received!"
     orderConfirmation.appendChild(header)
