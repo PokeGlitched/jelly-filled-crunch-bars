@@ -527,6 +527,12 @@ finishOrder.addEventListener("click", () => {
     orderHistory.push(orderSummary)
     localStorage.setItem("orderHistory", JSON.stringify(orderHistory))
     displayOrderHistory()
+    let printBTN = document.createElement("button")
+    printBTN.textContent = "Print Reciept?"
+    printBTN.addEventListener("click", () => {
+        window.print()
+    })
+    orderConfirmation.appendChild(printBTN)
     while (orderTable.rows.length > 1) {
         orderTable.deleteRow(-1)
     }
