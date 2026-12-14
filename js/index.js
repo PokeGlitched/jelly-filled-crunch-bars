@@ -448,15 +448,18 @@ function addBar() {
             } else if (i === 4) {
                 let subtotalText = document.createElement("p")
                 subtotalText.textContent = `$0.00`
+                subtotalText.addEventListener("input", updateCart)
             } else if (i === 5) {
                 let delBTN = document.createElement("button")
                 delBTN.textContent = "Remove Row?"
                 delBTN.addEventListener("click", () => {
                     newRow.remove()
+                    updateCart()
                 })
                 newCell.appendChild(delBTN)
             }
         }
+    updateCart()
 }
 
 addBar()
