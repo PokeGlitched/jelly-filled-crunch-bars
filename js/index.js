@@ -459,7 +459,7 @@ finishOrder.addEventListener("click", () => {
     orderConfirmation.innerHTML = ''
     for (let i = 0; i < orderDetails.length; i++) {
         let currentBar = document.createElement("p")
-        currentBar.textContent = `Jelly: ${orderDetails[i].jelly}, Crunch: ${orderDetails[i].crunch}, Quantity: ${orderDetails[i],quantity}`
+        currentBar.textContent = `Jelly: ${orderDetails[i].jelly}, Crunch: ${orderDetails[i].crunch}, Quantity: ${orderDetails[i].quantity}`
         orderConfirmation.appendChild(currentBar)
     }
 
