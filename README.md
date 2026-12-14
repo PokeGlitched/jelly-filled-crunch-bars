@@ -43,3 +43,6 @@ After 12/13/2026, this project will no longer be updated. Feel free to fork and 
 ## Notes
 - All phone numbers used are fake; do not call them.
 - Nothing will actually arrive, the entire website is fake.
+
+## Screenies
+![GIF Showing Title Screen Changes](imgs/titleChange.gif)
