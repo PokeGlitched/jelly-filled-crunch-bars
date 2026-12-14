@@ -404,7 +404,7 @@ function updateCart() {
     for (let i = 1; i < orderTable.rows.length; i++) {
         let lineQuantity = orderTable.rows[i].cells[2].querySelector("input").value
         let linePrice = lineQuantity * price
-        orderTable.rows[i].cells[2].querySelector("p").textContent = `$${linePrice}`
+        orderTable.rows[i].cells[4].querySelector("p").textContent = `$${linePrice}`
         subtotal += linePrice
     }
     totalBars = subtotal / price
@@ -443,10 +443,11 @@ function addBar() {
                 newCell.appendChild(input)
             } else if (i === 3) {
                 let priceText = document.createElement("p")
-                priceText.textContent = `${price}`
+                priceText.textContent = `${price} per bar`
                 newCell.appendChild(priceText)
             } else if (i === 4) {
-                let subtotalText = ""
+                let subtotalText = document.createElement("p")
+                subtotalText.textContent = `$0.00`
             } else if (i === 5) {
                 let delBTN = document.createElement("button")
                 delBTN.textContent = "Remove Row?"
