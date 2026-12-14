@@ -525,21 +525,19 @@ trackOrder.addEventListener("click", () => {
 
 let savedHistory = localStorage.getItem("orderHistory")
 const previousOrders = document.getElementById("orderHistory")
-let savedHistoryArray
 let orderHistory
 
 if (savedHistory) {
-    savedHistoryArray = JSON.parse(savedHistory)
-    orderHistory = savedHistoryArray
+    orderHistory = JSON.parse(savedHistory)
 } else {
     orderHistory = []
 }
 
 function grabHistory() {
-    for (let i = 0; i < savedHistoryArray.length; i++) {
+    for (let i = 0; i < orderHistory.length; i++) {
         let currentHistOrder = orderHistory[i]
         let currentLine = document.createElement("p")
-        currentLine.textContent = `Jelly: ${currentHistOrder.jelly}, Crunch: ${currentHistOrder.crunch}, Quantity, ${currentHistOrder.quantity}`
+        currentLine.textContent = `Order : ${currentHistOrder.jelly}, Crunch: ${currentHistOrder.crunch}, Quantity, ${currentHistOrder.quantity}`
         previousOrders.appendChild(currentLine)
     }
 }
