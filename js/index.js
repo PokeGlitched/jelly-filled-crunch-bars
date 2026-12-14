@@ -509,8 +509,7 @@ finishOrder.addEventListener("click", () => {
     let conformationStats = document.createElement("p")
     conformationStats.style.whiteSpace = 'pre-line'
     conformationStats.textContent = `
-    Total Bars:
-    ${totalBars}
+    Total Bars: ${totalBars}
     TOTAL: $${subtotal.toFixed(2)}
     `
     orderConfirmation.appendChild(conformationStats)
