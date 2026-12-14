@@ -54,6 +54,7 @@ Potential Features to Add
 
 ## Screenies
 ![GIF Showing Title Screen Changes](imgs/titleChange.gif)
+![Landing Page](imgs/landingPage.png)
 
 ## Credit
 Shoutout to the local Golden Boot Bakery for the idea!
