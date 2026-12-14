@@ -394,7 +394,7 @@ restartCrunchQ.addEventListener("click", () => {
 loadGuess()
 
 const orderTable = document.getElementById("orderTable")
-const price = 2.50
+const price = 1.50
 const totalBarsP = document.getElementById("totalBars")
 const cartSubtotal = document.getElementById("cartSubtotal")
 
@@ -404,7 +404,7 @@ function updateCart() {
     for (let i = 1; i < orderTable.rows.length; i++) {
         let lineQuantity = orderTable.rows[i].cells[2].querySelector("input").value
         let linePrice = lineQuantity * price
-        orderTable.rows[i].cells[4].querySelector("p").textContent = `$${linePrice}`
+        orderTable.rows[i].cells[4].querySelector("p").textContent = `$${linePrice.toFixed(2)}`
         subtotal += linePrice
     }
     totalBars = subtotal / price
@@ -444,7 +444,7 @@ function addBar() {
                 newCell.appendChild(input)
             } else if (i === 3) {
                 let priceText = document.createElement("p")
-                priceText.textContent = `${price.toFixed(2)} per bar`
+                priceText.textContent = `$${price.toFixed(2)} per bar`
                 newCell.appendChild(priceText)
             } else if (i === 4) {
                 let subtotalText = document.createElement("p")
