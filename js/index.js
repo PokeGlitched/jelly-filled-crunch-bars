@@ -490,7 +490,8 @@ finishOrder.addEventListener("click", () => {
     orderConfirmation.appendChild(header)
 
     let id = document.createElement("p")
-    id.textContent = `Your Order ID is: JFC-${Math.floor(Math.random() * 1000000)}`
+    let ID = `JFC-${Math.floor(Math.random() * 1000000)}`
+    id.textContent = `Your Order ID is: ${ID}`
     orderConfirmation.appendChild(id)
     for (let i = 0; i < orderDetails.length; i++) {
         let currentBar = document.createElement("p")
@@ -540,7 +541,9 @@ function displayOrderHistory() {
     }
     for (let i = 0; i < orderHistory.length; i++) {
         let currentHistOrder = orderHistory[i]
-        let currentLine = document.createElement("p")
+        let currentLine = document.createElement("div")
+        let currentHeader = document.createElement("h1")
+        currentHeader.textContent = currentHistOrder.id
         currentLine.textContent = `Order : ${currentHistOrder.jelly}, Crunch: ${currentHistOrder.crunch}, Quantity, ${currentHistOrder.quantity}`
         previousOrders.appendChild(currentLine)
     }
