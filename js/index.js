@@ -572,7 +572,7 @@ function displayOrderHistory() {
         currentHeader.textContent = currentHistOrder.id
         currentLine.appendChild(currentHeader)
         let line1 = document.createElement("p")
-        line1.textContent = `Total Bars: ${currentHistOrder.totalBars}. Subtotal: ${currentHistOrder.subtotal}`
+        line1.textContent = `Total Bars: ${currentHistOrder.totalBars}. Subtotal: $${currentHistOrder.subtotal.toFixed(2)}`
         currentLine.appendChild(line1)
         for (let j = 0; j < currentHistOrder.items.length; j++) {
             let currentItemP = document.createElement("p")
