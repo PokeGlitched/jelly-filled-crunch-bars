@@ -506,13 +506,14 @@ finishOrder.addEventListener("click", () => {
         currentBar.textContent = `Jelly: ${orderDetails[i].jelly}, Crunch: ${orderDetails[i].crunch}, Quantity: ${orderDetails[i].quantity}`
         orderConfirmation.appendChild(currentBar)
     }
-    let conformationStates = document.createElement("p")
-    conformationStates.style.whiteSpace = 'pre-line'
-    conformationStates.textContent = `
+    let conformationStats = document.createElement("p")
+    conformationStats.style.whiteSpace = 'pre-line'
+    conformationStats.textContent = `
     Total Bars:
     ${totalBars}
     TOTAL: $${subtotal}
     `
+    orderConfirmation.appendChild(conformationStats)
     console.log(orderDetails)
     let orderSummary = {
         id: ID,
