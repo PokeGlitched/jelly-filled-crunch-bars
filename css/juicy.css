@@ -56,12 +56,19 @@ button {
     border-radius: 4px;
     padding: 4px;
     border: none;
+    margin: 4px;
+    gap: 4px;
+    padding: 4px;
 }
 
 button:hover {
     filter: brightness(70%);
     transform: scale(1.01);
     transition: 0.2s;
+}
+
+.chosen {
+    filter: brightness(70%);
 }
 
 input, select {
