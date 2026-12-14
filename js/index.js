@@ -394,10 +394,11 @@ restartCrunchQ.addEventListener("click", () => {
 loadGuess()
 
 const orderTable = document.getElementById("orderTable")
+const price = 2.50
 
 function addBar() {
     let newRow = orderTable.insertRow()
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 6; i++) {
             let newCell = newRow.insertCell()
             if (i === 0) {
                 let jellyOptions = document.createElement("select")
@@ -425,6 +426,12 @@ function addBar() {
                 input.placeholder = "#?"
                 newCell.appendChild(input)
             } else if (i === 3) {
+                let priceText = document.createElement("p")
+                priceText.textContent = `${price}`
+                newCell.appendChild(priceText)
+            } else if (i === 4) {
+                let subtotalText = ""
+            } else if (i === 5) {
                 let delBTN = document.createElement("button")
                 delBTN.textContent = "Remove Row?"
                 delBTN.addEventListener("click", () => {
