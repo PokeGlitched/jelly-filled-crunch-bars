@@ -512,7 +512,7 @@ finishOrder.addEventListener("click", () => {
         id: ID,
         totalBars: totalBars,
         subtotal: subtotal,
-        items: rowDetails
+        items: orderDetails
     }
     orderHistory.push(orderSummary)
     localStorage.setItem("orderHistory", JSON.stringify(orderHistory))
