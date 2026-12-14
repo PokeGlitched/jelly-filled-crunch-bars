@@ -105,3 +105,30 @@ input, select {
     background-color: var(--text);
     padding: 3px;
 }
+
+@media print {
+    all {
+        visibility: none;
+    };
+    #orderConfirmation, #orderConfirmation * {
+        visibility: visible;
+    }
+    #orderConfirmation {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 20px;
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        box-shadow: none;
+    }
+    #orderConfirmation * {
+        background-color: transparent !important;
+        color: #000000 !important;
+    }
+    #printBTN {
+        display: none !important;
+    }
+}

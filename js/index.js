@@ -529,6 +529,7 @@ finishOrder.addEventListener("click", () => {
     displayOrderHistory()
     let printBTN = document.createElement("button")
     printBTN.textContent = "Print Reciept?"
+    printBTN.id = "printBTN"
     printBTN.addEventListener("click", () => {
         window.print()
     })
