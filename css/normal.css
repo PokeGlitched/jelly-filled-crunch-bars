@@ -108,7 +108,7 @@ input, select {
 
 @media print {
     body * {
-        visibility: hidden;
+        display: none;
     };
     #jelly.normalSide {
         display: block !important;
@@ -116,6 +116,7 @@ input, select {
     }
     #orderConfirmation, #orderConfirmation * {
         visibility: visible;
+        display: block !important;
     }
     #orderConfirmation {
         position: absolute;
