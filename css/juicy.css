@@ -13,19 +13,27 @@
 :root {
   --DynaPuff: 'DynaPuff', sans-serif;
   --Yusei: 'Yusei_Magic', sans-serif;
+  --background: #ffe4ca;
+  --text: #ff5353;
 }
 
 body {
-    background-color: #ffe4ca;
-    color: #ff5353;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--Yusei);
 }
 
 h1 {
     font-family: var(--DynaPuff);
 }
 
+.title {
+    text-align: center;
+    font-size: 64px;
+}
+
 p {
-    color: #763510;
+    color: var(--text);
     font-family: var(--Yusei)
 }
 
@@ -42,66 +50,61 @@ p {
 }
 
 button {
-    background-color: #ff5353;
-    color: #763510;
+    color: var(--background);
+    background-color: var(--text);
     font-family: var(--Yusei);
-    border-style: none;
     border-radius: 4px;
-    margin: 4px;
+    padding: 4px;
+    border: none;
 }
 
-#imageJuice {
-    width: 200px;
-    height: 200px;
-    object-fit: contain;
+button:hover {
+    filter: brightness(70%);
+    transform: scale(1.01);
+    transition: 0.2s;
 }
 
-table {
-
+input, select {
+    background-color: inherit;
+    color: inherit;
+    border: none;
+    border-radius: 2px;
     text-align: center;
+    font-family: inherit;
+}
 
-    th {
-        font-family: var(--DynaPuff);
-        padding: 4px;
+.small {
+    font-size: medium;
+    text-align: center;
+}
+
+.switches {
+    text-align: center;
+}
+
+#orderTable tr:nth-child(even) {
+    background-color: var(--background);
+    color: var(--text);
+    border: 1px solid var(--text);
+    border-radius: 2px;
+    text-align: center;
+    font-family: var(--Yusei);
+}
+
+#orderTable tr:nth-child(odd) {
+    background-color: none;
+    input, select {
+        background-color: var(--text);
+        padding: 2px
     }
-    td {
-        font-family: var(--Yusei);
-        padding: 4px;
-    }
+    color: var(--background);
+    border: 1px solid var(--background);
+    border-radius: 2px;
+    text-align: center;
+    font-family: var(--Yusei);
 }
 
-#prevJuice {
-    padding: 10px 18px;
-    border: none;
-    border-radius: 12px;
-    margin: 18px;
-    cursor: pointer;
-    margin: 5px;
-    transform: transition 0.2s ease;
-}
-
-#nextJuice {
-    padding: 10px 18px;
-    border: none;
-    border-radius: 12px;
-    margin: 18px;
-    cursor: pointer;
-    margin: 5px;
-    transform: transition 0.2s ease;
-}
-
-#prevJuice:hover {
-    transform: scale(1.1)
-}
-
-#nextJuice:hover {
-    transform: scale(1.1)
-}
-
-.chosen {
-    filter: brightness(79%);
-}
-
-.hidden {
-    display: none;
+#orderTable th {
+    background-color: var(--text);
+    padding: 3px;
 }
