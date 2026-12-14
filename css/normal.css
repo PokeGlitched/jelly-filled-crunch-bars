@@ -65,3 +65,7 @@ input, select {
     font-size: medium;
     text-align: center;
 }
+
+.switches {
+    text-align: center;
+}
