@@ -408,6 +408,8 @@ function updateCart() {
         subtotal += linePrice
     }
     totalBars = subtotal / price
+    totalBarsP.textContent = `${totalBars.toFixed(0)} bars in cart`
+    cartSubtotal.textContent = `Subtotal: ${subtotal.toFixed(2)}`
 }
 
 function addBar() {
