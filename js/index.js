@@ -514,6 +514,9 @@ finishOrder.addEventListener("click", () => {
         subtotal: subtotal,
         items: rowDetails
     }
+    orderHistory.push(orderSummary)
+    localStorage.setItem("orderHistory", JSON.stringify(orderHistory))
+    displayOrderHistory()
     while (orderTable.rows.length > 1) {
         orderTable.deleteRow(-1)
     }
