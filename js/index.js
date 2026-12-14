@@ -474,7 +474,9 @@ const orderConfirmation = document.getElementById("orderConfirmation")
 
 finishOrder.addEventListener("click", () => {
     let orderDetails = []
-    
+    let totalBars = 0
+    let subtotal = 0
+
     for (let i = 1; i < orderTable.rows.length; i++) {
         let rowDetails = {
             jelly: orderTable.rows[i].cells[0].querySelector("select").value,
@@ -501,7 +503,12 @@ finishOrder.addEventListener("click", () => {
     }
 
     console.log(orderDetails)
-
+    let orderSummary = {
+        id: ID,
+        totalBars: totalBars,
+        subtotal: subtotal,
+        items: rowDetails
+    }
     while (orderTable.rows.length > 1) {
         orderTable.deleteRow(-1)
     }
