@@ -534,6 +534,10 @@ if (savedHistory) {
 }
 
 function displayOrderHistory() {
+    previousOrders.innerHTML = ""
+    if (orderHistory == null) {
+        previousOrders.textContent = "No historical orders yet - place the first one today!"
+    }
     for (let i = 0; i < orderHistory.length; i++) {
         let currentHistOrder = orderHistory[i]
         let currentLine = document.createElement("p")
