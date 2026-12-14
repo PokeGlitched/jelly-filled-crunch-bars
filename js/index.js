@@ -488,9 +488,9 @@ finishOrder.addEventListener("click", () => {
     for (let i = 0; i < orderDetails.length; i++){
         let quantity = Number(orderDetails[i].quantity)
         totalBars += quantity
-        subtotal += totalBars * price
+        
     }
-
+    subtotal = totalBars * price
     orderConfirmation.innerHTML = ''
     let header = document.createElement("h1")
     header.textContent = "Your Order Has Been Received!"
