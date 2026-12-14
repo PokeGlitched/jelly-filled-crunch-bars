@@ -1,19 +1,27 @@
 :root {
   --Trebuchet: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   --CourierNew: 'Courier New', Courier, monospace;
+  --background: #b99165;
+  --text: #462705
 }
 
 body {
-    background-color: #d8d8d8;
-    color: #23221e;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--Trebuchet);
 }
 
 h1 {
     font-family: var(--CourierNew);
 }
 
+.title {
+    text-align: center;
+    font-size: 64px;
+}
+
 p {
-    color: #141211;
+    color: var(--text);
     font-family: var(--Trebuchet)
 }
 
@@ -30,7 +38,14 @@ p {
 }
 
 button {
-    color: #d8d8d8;
-    background-color: #141211;
+    color: var(--background);
+    background-color: var(--text);
     font-family: var(--Trebuchet);
+    border-radius: 4px;
+    padding: 4px;
+    :hover {
+        filter: brightness(70%);
+        transform: scale(1.1);
+        transition: 0.2s;
+    }
 }
