@@ -573,9 +573,6 @@ function displayOrderHistory() {
         previousOrders.appendChild(currentLine)
     }
     }
-    
 }
 
-
-
-
+displayOrderHistory()
