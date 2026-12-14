@@ -458,7 +458,7 @@ finishOrder.addEventListener("click", () => {
 
     orderConfirmation.innerHTML = ''
     let header = document.createElement("h1")
-    header.textContent = "Your Order Has Been Recieved!"
+    header.textContent = "Your Order Has Been Received!"
     orderConfirmation.appendChild(header)
     for (let i = 0; i < orderDetails.length; i++) {
         let currentBar = document.createElement("p")
