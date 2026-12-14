@@ -511,7 +511,7 @@ finishOrder.addEventListener("click", () => {
     conformationStats.textContent = `
     Total Bars:
     ${totalBars}
-    TOTAL: $${subtotal}
+    TOTAL: $${subtotal.toFixed(2)}
     `
     orderConfirmation.appendChild(conformationStats)
     console.log(orderDetails)
