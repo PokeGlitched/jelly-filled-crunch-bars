@@ -60,3 +60,8 @@ input, select {
     text-align: center;
     font-family: var(--Trebuchet);
 }
+
+.small {
+    font-size: medium;
+    text-align: center;
+}
