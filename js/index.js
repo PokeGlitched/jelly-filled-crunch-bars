@@ -454,6 +454,9 @@ finishOrder.addEventListener("click", () => {
         }
         orderDetails.push(rowDetails)
     }
+
+    console.log(orderDetails)
+
     for (let i = 1; i < orderTable.rows.length; i++) {
         orderTable.deleteRow(-1)
     }
@@ -466,6 +469,7 @@ const trackingResults = document.getElementById("trackingResults")
 
 trackOrder.addEventListener("click", () => {
     let ID = orderIDInput.value
+    trackingResults.style.whiteSpace = 'pre-line'
     trackingResults.textContent = `
     Your Order Details
     ID: ${ID}
