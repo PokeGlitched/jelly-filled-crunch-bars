@@ -462,7 +462,7 @@ finishOrder.addEventListener("click", () => {
     orderConfirmation.appendChild(header)
 
     let id = document.createElement("p")
-    id.textContent = `Your Order ID is: JFC-${Math.floor(Math.random * 1000000)}`
+    id.textContent = `Your Order ID is: JFC-${Math.floor(Math.random() * 1000000)}`
     orderConfirmation.appendChild(id)
     for (let i = 0; i < orderDetails.length; i++) {
         let currentBar = document.createElement("p")
