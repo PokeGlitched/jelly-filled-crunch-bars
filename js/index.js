@@ -533,7 +533,7 @@ if (savedHistory) {
     orderHistory = []
 }
 
-function grabHistory() {
+function displayOrderHistory() {
     for (let i = 0; i < orderHistory.length; i++) {
         let currentHistOrder = orderHistory[i]
         let currentLine = document.createElement("p")
