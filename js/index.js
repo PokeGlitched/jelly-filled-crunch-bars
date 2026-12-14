@@ -468,6 +468,7 @@ finishOrder.addEventListener("click", () => {
     while (orderTable.rows.length > 1) {
         orderTable.deleteRow(-1)
     }
+    addBar()
 })
 
 const orderIDInput = document.getElementById("orderInputID")
