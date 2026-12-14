@@ -96,3 +96,8 @@ td {
 .chosen {
     filter: brightness(70%);
 }
+
+.small {
+    font-size: medium;
+    text-align: center;
+}
